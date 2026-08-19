@@ -101,7 +101,19 @@ Deployed a web page on an Ubuntu EC2 instance using Apache and configured the se
 - Infrastructure as Code
 - Linux Administration
 
+## 🎯 My Goal
+
+To grow as a DevOps Engineer by building real-world projects,
+strengthening my AWS and automation skills, and continuously learning
+modern DevOps practices.
+
+---
+
+⭐ **Thanks for visiting my profile!**
+
+💡 *Always learning. Always building. Always improving.*
+
 ## 📫 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/sanjay-s-6a243727a)
-- 📧 sanjaysanjana1717@gmail.com
+📫 **Email:** sanjaysanjana1717@gmail.com  
+💼 **LinkedIn:** [Sanjay S](https://www.linkedin.com/in/sanjay-s-6a243727a)
