@@ -28,6 +28,27 @@ improving my practical DevOps skills.
 - YAML
 - HTML
 
+## 🛠️ DevOps & Cloud Skills
+
+### ☁️ Cloud
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
+![EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?logo=amazon-ec2&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?logo=amazon-aws&logoColor=white)
+
+### 🔄 DevOps
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)
+
+### 🐧 Operating Systems
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)
+
+### 🌐 Web & Configuration
+![Apache](https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=white)
+
 ## 🚀 Featured Projects
 
 ### ☁️ AWS CloudFormation Infrastructure
