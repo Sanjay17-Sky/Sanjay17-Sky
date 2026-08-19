@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Sanjay S
 
-<!--
-**Sanjay17-Sky/Sanjay17-Sky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring DevOps Engineer | AWS | Cloud | CI/CD
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate about Cloud Computing,
+AWS, DevOps, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building and deploying cloud-based projects and continuously
+improving my practical DevOps skills.
+
+- ☁️ Learning AWS & Cloud Infrastructure
+- 🔄 Practicing CI/CD with GitHub Actions
+- 🏗️ Working with AWS CloudFormation
+- 🖥️ Deploying applications on AWS EC2
+- 🐧 Working with Linux and Ubuntu
+- 🚀 Continuously building hands-on DevOps projects
+
+## 🛠️ Technologies & Tools
+
+- AWS
+- CloudFormation
+- EC2
+- Git & GitHub
+- GitHub Actions
+- Linux / Ubuntu
+- Apache
+- Nginx
+- YAML
+- HTML
