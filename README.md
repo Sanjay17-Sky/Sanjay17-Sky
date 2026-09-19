@@ -1,6 +1,6 @@
 # Hi 👋, I'm Sanjay S
 
-### Aspiring DevOps Engineer | AWS | Cloud | CI/CD
+### Aspiring DevOps Engineer | AWS | Cloud | CI/CD | Github Actions 
 
 I'm a Computer Science Engineering student passionate about Cloud Computing,
 AWS, DevOps, and automation.
